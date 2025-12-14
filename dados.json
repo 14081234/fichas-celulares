@@ -1,0 +1,26 @@
+[
+    {
+        "modelo": "Samsung Galaxy S23",
+        "tela": "6.1 AMOLED",
+        "processador": "Snapdragon 8 Gen 2",
+        "ram": "8 GB",
+        "armazenamento": "128 / 256 GB",
+        "camera": "50 MP",
+        "bateria": "3900 mAh",
+        "sistema": "Android",
+        "imagem": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Samsung_Galaxy_S23.png"
+    },
+    {
+        "modelo": "iPhone 14",
+        "tela": "6.1 OLED",
+        "processador": "A15 Bionic",
+        "ram": "6 GB",
+        "armazenamento": "128 / 256 / 512 GB",
+        "camera": "12 MP",
+        "bateria": "3279 mAh",
+        "sistema": "iOS",
+        "imagem": "https://upload.wikimedia.org/wikipedia/commons/3/3e/IPhone_14.png"
+    }
+]
+
+

@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Fichas Técnicas de Celulares</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+            color: #e5e7eb;
+        }
+
+        header {
+            background: #020617;
+            padding: 20px;
+            text-align: center;
+        }
+
+        header h1 {
+            margin: 0;
+            color: #38bdf8;
+        }
+
+        header input {
+            margin-top: 15px;
+            padding: 10px;
+            width: 90%;
+            max-width: 400px;
+            border-radius: 6px;
+            border: none;
+            font-size: 16px;
+        }
+
+        main {
+            padding: 20px;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #020617;
+            border-radius: 12px;
+            padding: 15px;
+            box-shadow: 0 0 15px #000;
+            transition: transform 0.2s;
+        }
+
+        .card:hover {
+            transform: scale(1.02);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+            margin-bottom: 10px;
+        }
+
+        .card h2 {
+            margin: 5px 0;
+            color: #22c55e;
+        }
+
+        .card ul {
+            list-style: none;
+            padding: 0;
+            font-size: 14px;
+        }
+
+        .card li {
+            margin-bottom: 6px;
+            border-bottom: 1px solid #1e293b;
+            padding-bottom: 4px;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #020617;
+            font-size: 14px;
+            color: #94a3b8;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>📱 Fichas Técnicas de Celulares</h1>
+        <p>Busque pelo modelo</p>
+        <input type="text" id="search" placeholder="Ex: Samsung, iPhone, Xiaomi..." onkeyup="buscar()">
+    </header>
+
+    <main id="lista">
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/9/9e/Samsung_Galaxy_S23.png">
+            <h2>Samsung Galaxy S23</h2>
+            <ul>
+                <li><b>Tela:</b> 6.1" AMOLED</li>
+                <li><b>Processador:</b> Snapdragon 8 Gen 2</li>
+                <li><b>RAM:</b> 8 GB</li>
+                <li><b>Armazenamento:</b> 128 / 256 GB</li>
+                <li><b>Câmera:</b> 50 MP</li>
+                <li><b>Bateria:</b> 3900 mAh</li>
+                <li><b>Sistema:</b> Android</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/3/3e/IPhone_14.png">
+            <h2>iPhone 14</h2>
+            <ul>
+                <li><b>Tela:</b> 6.1" OLED</li>
+                <li><b>Processador:</b> A15 Bionic</li>
+                <li><b>RAM:</b> 6 GB</li>
+                <li><b>Armazenamento:</b> 128 / 256 / 512 GB</li>
+                <li><b>Câmera:</b> 12 MP</li>
+                <li><b>Bateria:</b> 3279 mAh</li>
+                <li><b>Sistema:</b> iOS</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <img src="https://upload.wikimedia.org/wikipedia/commons/6/6a/Xiaomi_Redmi_Note_12.png">
+            <h2>Xiaomi Redmi Note 12</h2>
+            <ul>
+                <li><b>Tela:</b> 6.67" AMOLED</li>
+                <li><b>Processador:</b> Snapdragon 685</li>
+                <li><b>RAM:</b> 4 / 6 GB</li>
+                <li><b>Armazenamento:</b> 64 / 128 GB</li>
+                <li><b>Câmera:</b> 50 MP</li>
+                <li><b>Bateria:</b> 5000 mAh</li>
+                <li><b>Sistema:</b> Android</li>
+            </ul>
+        </div>
+
+    </main>
+
+    <footer>
+        © 2025 – Projeto HTML | Fichas Técnicas de Celulares
+    </footer>
+
+    <script>
+        function buscar() {
+            let input = document.getElementById("search").value.toLowerCase();
+            let cards = document.querySelectorAll(".card");
+
+            cards.forEach(card => {
+                let titulo = card.querySelector("h2").innerText.toLowerCase();
+                card.style.display = titulo.includes(input) ? "block" : "none";
+            });
+        }
+    </script>
+
+</body>
+
+</html>
